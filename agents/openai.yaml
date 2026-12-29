@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Writing Collaborator"
+  short_description: "Draft and review papers against the evidence"
+  default_prompt: "Use $paper-writing-collaborator to revise my abstract against the results and flag any claim the evidence cannot support."
